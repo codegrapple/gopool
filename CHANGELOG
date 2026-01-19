@@ -1,0 +1,4 @@
+2026-01-16  Arian Behvandnejad  <behvandnejad@gmail.com>
+
+	* Pool with configurable minimum and maximum workers
+	* Handle abstraction to bind tasks to a single goroutine

@@ -1,0 +1,14 @@
+# Tests
+*.test
+*.out
+
+# IDEs
+.idea
+.vscode
+
+# Emacs
+*~
+\#*\#
+
+# OS
+.DS_Store
